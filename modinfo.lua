@@ -12,6 +12,9 @@ reign_of_giants_compatible = true
 shipwrecked_compatible = true
 hamlet_compatible = true
 
+icon_atlas = "modicon.xml"
+icon = "modicon.tex"
+
 configuration_options =
 {
     {

@@ -1,5 +1,9 @@
 # 砍树无树桩 (No Tree Stumps)
 
+<p align="left">
+  <img src="./modicon.png" alt="砍树无树桩 Mod 图标" width="128" />
+</p>
+
 适用于 **《饥荒：单机版》（Don't Starve）**（支持 WeGame / Steam 平台，API Version 6）的轻量化功能 Mod。
 
 砍倒树木后自动清除树桩，并将原本需要用铲子挖掘树桩才会得到的木头（或对应特殊产物）直接掉落出来，同时完整保留树木倒下动画与震屏手感。
@@ -39,3 +43,7 @@
    - Steam：`...\Steam\steamapps\common\dont_starve\mods\no_tree_stumps\`
 2. 启动游戏，进入主菜单 **模组（Mods）**。
 3. 找到 **「砍树无树桩 (No Tree Stumps)」** 并启用，按需调整配置后即可进入游戏。
+
+## 开发复盘与 AI 制作指南
+
+如果你想参考本 Mod 的完整制作过程（含 WeGame 单机版防坑指南、全 DLC 树木源码调研、KTEX 图标无损转换脚本与 AI 协作提示词模板），请参阅：[使用 AI 制作《饥荒：单机版》Mod 全流程实战指南](./docs/ai-modding-guide.md)。
